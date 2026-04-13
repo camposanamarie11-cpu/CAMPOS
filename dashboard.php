@@ -4,9 +4,7 @@ if(!isset($_SESSION['user'])){
     header("Location: index.php");
     exit();
 }
-
 ?>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,6 +13,8 @@ if(!isset($_SESSION['user'])){
     <title>Document</title>
 </head>
 <body>
-    <h2>Welcome to my page, <?php echo $_SESSION['user']; ?></h2>
+    <h2>Welcome, <?php echo $_SESSION['user']?>!</h2>
+    <a href="main.php">click me!</a>
+
 </body>
 </html>

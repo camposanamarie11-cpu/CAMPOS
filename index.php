@@ -13,7 +13,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST'){
         header("Location: dashboard.php");
         exit();
     }else{
-        $error = "Invalid username or password.";
+        $error = "Invalid Username or Password";
     }
 }
 
@@ -24,24 +24,20 @@ if($_SERVER['REQUEST_METHOD'] == 'POST'){
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Form</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
 </head>
 <body>
+    <h2>Ana Marie B. Campos</h2>
+    <h3>LOGIN SYSTEM</h3>
     
-    <div class="container">  
-        <h1>Welcome</h1>
-        <h2>Abdullah S. Naga</h2>
+    <?php if (!empty($error)) echo "<p style = 'color:red'>$error</p>"?>
 
-        <!-- ADD onsubmit -->
-        <form method="POST">
-            <label>User Name:</label><br>
-            <input type="text" name="username"><br>
-            <label>Password:</label><br>
-            <input type="password" name="password"><br>
-
-            <button type="">Login</button>
-        </form>
-    </div>
+    <form method="POST">
+        <label>User Name:</label><br>
+        <input type="text" name="username"><br>
+        <label>Password:</label><br>
+        <input type="password" name="password"><br>
+        <button type="">Login</button>
+    </form>
 </body>
 </html>
